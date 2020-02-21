@@ -1,1 +1,1 @@
-Добро пожалолвать в xeaf-net/rack wiki!
+Добро подаловать в Rack Wiki!
